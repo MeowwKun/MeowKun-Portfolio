@@ -1,0 +1,278 @@
+{
+ "photo": [
+  {
+   "src": "/portfolio-page/photo/photo-7-12-20-44.webp",
+   "w": 1920,
+   "h": 1442,
+   "alt": "Punakha Dzong lit at dusk across the river, two monks on the bank"
+  },
+  {
+   "src": "/portfolio-page/photo/sky.webp",
+   "w": 1920,
+   "h": 814,
+   "alt": "Clouds over a rooftop and pine trees"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-12-23-38-59.webp",
+   "w": 1920,
+   "h": 1441,
+   "alt": "Stone chorten on a rocky outcrop"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-1-23-38-59.webp",
+   "w": 1716,
+   "h": 952,
+   "alt": "Yellow petunias in warm evening light"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-2-12-20-44.webp",
+   "w": 1804,
+   "h": 758,
+   "alt": "White dzong walls above a green valley"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-5-12-20-44.webp",
+   "w": 1920,
+   "h": 1442,
+   "alt": "Two tall trees above a cloud-filled valley"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-10-23-38-59.webp",
+   "w": 1440,
+   "h": 1920,
+   "alt": "Painted window frame beside a whitewashed brick wall"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-3-23-38-59.webp",
+   "w": 1716,
+   "h": 966,
+   "alt": "Orange chair in a garden"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-22-12-20-44.webp",
+   "w": 1920,
+   "h": 810,
+   "alt": "Storm clouds with a dark tree at the edge"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-8-12-20-44.webp",
+   "w": 1804,
+   "h": 752,
+   "alt": "Basketball hoop against a deep blue sky"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-9-23-38-59.webp",
+   "w": 1388,
+   "h": 780,
+   "alt": "Old painted door behind hanging branches"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-4-12-20-44.webp",
+   "w": 1800,
+   "h": 754,
+   "alt": "Kitten asleep in cupped hands"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-5-23-38-59.webp",
+   "w": 1720,
+   "h": 1144,
+   "alt": "Carved timber eaves against the sky"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-8-23-38-59.webp",
+   "w": 1388,
+   "h": 780,
+   "alt": "Red flower on a bare branch"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-2-23-38-59.webp",
+   "w": 1716,
+   "h": 960,
+   "alt": "Pink flowers with a walker out of focus"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-3-12-20-44.webp",
+   "w": 1808,
+   "h": 760,
+   "alt": "Dzong rooftops between trees"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-6-23-38-59.webp",
+   "w": 1388,
+   "h": 780,
+   "alt": "Two people walking down a shaded road"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-1-12-20-44.webp",
+   "w": 1800,
+   "h": 749,
+   "alt": "Looking up at red roof timbers"
+  }
+ ],
+ "print": [
+  {
+   "src": "/portfolio-page/photo/photo-13-12-20-44.webp",
+   "w": 1120,
+   "h": 1144,
+   "alt": "Singer with guitar in stage smoke"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-16-12-20-44.webp",
+   "w": 1132,
+   "h": 1148,
+   "alt": "Concert crowd under stage lights"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-17-12-20-44.webp",
+   "w": 1148,
+   "h": 1148,
+   "alt": "Prayer flags radiating from a pole"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-12-12-20-44.webp",
+   "w": 1124,
+   "h": 1140,
+   "alt": "Blurred festival crowd at night"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-21-12-20-44.webp",
+   "w": 1132,
+   "h": 1148,
+   "alt": "Baristas working behind a counter"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-14-12-20-44.webp",
+   "w": 1140,
+   "h": 1144,
+   "alt": "Band on stage in haze"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-18-12-20-44.webp",
+   "w": 1149,
+   "h": 1144,
+   "alt": "Street traffic beneath a flyover"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-20-12-20-44.webp",
+   "w": 1144,
+   "h": 1148,
+   "alt": "Smoke over a night concert"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-9-12-20-44.webp",
+   "w": 1148,
+   "h": 1136,
+   "alt": "Boardwalk along a Thimphu street"
+  },
+  {
+   "src": "/portfolio-page/photo/photo-15-12-20-44.webp",
+   "w": 1140,
+   "h": 1144,
+   "alt": "Scooters on a road beside a flyover"
+  }
+ ],
+ "art": [
+  {
+   "src": "/portfolio-page/art/escape.webp",
+   "w": 1212,
+   "h": 1384,
+   "alt": "Digital painting of a figure in red before a mountain lake"
+  },
+  {
+   "src": "/portfolio-page/art/14-7-24.webp",
+   "w": 660,
+   "h": 752,
+   "alt": "Digital painting of two people under an orange cloud"
+  },
+  {
+   "src": "/portfolio-page/art/15-4-23.webp",
+   "w": 872,
+   "h": 1088,
+   "alt": "Digital painting of birds on power lines at pink sunset"
+  },
+  {
+   "src": "/portfolio-page/art/4-2-23.webp",
+   "w": 888,
+   "h": 888,
+   "alt": "Digital illustration of a cat at a window over a red city"
+  },
+  {
+   "src": "/portfolio-page/art/sotfp.webp",
+   "w": 1820,
+   "h": 1024,
+   "alt": "Digital painting of two cloaked figures under a tree by a snowy peak"
+  },
+  {
+   "src": "/portfolio-page/art/20230629-170213.webp",
+   "w": 920,
+   "h": 1112,
+   "alt": "Painting of a lit house under a red evening sky"
+  },
+  {
+   "src": "/portfolio-page/art/20250830-212113.webp",
+   "w": 1800,
+   "h": 1012,
+   "alt": "Ink and colour drawing of a shop house"
+  },
+  {
+   "src": "/portfolio-page/art/20250307-002402.webp",
+   "w": 1076,
+   "h": 1412,
+   "alt": "Ink drawing of a layered shop front"
+  },
+  {
+   "src": "/portfolio-page/art/20250304-212744.webp",
+   "w": 936,
+   "h": 1160,
+   "alt": "Ink drawing of a tall house and trees"
+  },
+  {
+   "src": "/portfolio-page/art/20250306-004712.webp",
+   "w": 1260,
+   "h": 1548,
+   "alt": "Ink drawing of a market stall"
+  },
+  {
+   "src": "/portfolio-page/art/20230721-102252.webp",
+   "w": 1272,
+   "h": 980,
+   "alt": "Backpack with a hand-painted Starry Night panel"
+  },
+  {
+   "src": "/portfolio-page/art/20250413-143003.webp",
+   "w": 644,
+   "h": 780,
+   "alt": "Ink drawing of a tall house on a cafe table beside dried flowers"
+  },
+  {
+   "src": "/portfolio-page/art/20250802-165838.webp",
+   "w": 1636,
+   "h": 920,
+   "alt": "White bag painted with four Studio Ghibli characters"
+  },
+  {
+   "src": "/portfolio-page/art/20250802-165857.webp",
+   "w": 1760,
+   "h": 992,
+   "alt": "White bag painted with Totoro holding a leaf umbrella"
+  },
+  {
+   "src": "/portfolio-page/art/img-20250605-185623-373.webp",
+   "w": 1920,
+   "h": 1208,
+   "alt": "Illustration of the Dochula chortens with the peaks behind them named"
+  },
+  {
+   "src": "/portfolio-page/art/snapchat-1405832003.webp",
+   "w": 1072,
+   "h": 444,
+   "alt": "Sketchbook drawing of a seated figure beside handwritten lines"
+  },
+  {
+   "src": "/portfolio-page/art/snapchat-18240968.webp",
+   "w": 1556,
+   "h": 647,
+   "alt": "Ink drawing of a layered shop front on a desk with headphones"
+  }
+ ]
+}
