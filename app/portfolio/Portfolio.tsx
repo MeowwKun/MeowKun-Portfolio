@@ -182,7 +182,7 @@ export default function Portfolio() {
           <div className={styles.nameRow}>
             <div>
               <h1 id="name">Sujal Nepal</h1>
-              <p className={styles.role}>Creative Engineer and Cinematographer</p>
+              <p className={styles.role}>Visual Storyteller</p>
             </div>
             <div className={styles.links}>
               <a href={contact.instagram} target="_blank" rel="noreferrer" aria-label={`Instagram ${contact.handle}`} title={contact.handle}>
